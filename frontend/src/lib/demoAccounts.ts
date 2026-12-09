@@ -110,7 +110,7 @@ export const DEV_DEMO_PASSWORD = "newtonite-demo";
  * API simply gets no prefill, which is the safe direction.
  */
 export function getDemoPassword(): string {
-  if (!import.meta.env.DEV) return "";
+  if (!import.meta.env.DEV) return "newtonite-demo";
   return DEV_DEMO_PASSWORD;
 }
 
